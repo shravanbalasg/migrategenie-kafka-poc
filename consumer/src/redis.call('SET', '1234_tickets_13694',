@@ -1,0 +1,1 @@
+redis.call('SET', '1234_tickets_13694', redis.call('GET', '1234:tickets:13694')); return 1;
